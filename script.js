@@ -1,0 +1,1 @@
+// Landing page interactions go here later — nothing needed yet
